@@ -1,0 +1,6 @@
+{
+  "name": "INDOSM",
+  "description": "Learn Together • Build Together • Develop Together. Affordable premium educational platform offering recorded courses, eBooks, and digital products for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
